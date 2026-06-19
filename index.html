@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcoustiLab - Media Pembelajaran Gelombang Bunyi</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode"> <!-- Default to dark mode for premium look -->
+    
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <svg class="brand-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                <path d="M19 10v1a7 7 0 0 1-14 0v-1"></path>
+                <line x1="12" x2="12" y1="19" y2="22"></line>
+            </svg>
+            <span class="brand-text">Acousti<span>Lab</span></span>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="#home" class="nav-item active" data-section="home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <span>Beranda</span>
+            </a>
+            <a href="#doppler" class="nav-item" data-section="doppler">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path>
+                    <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"></path>
+                    <circle cx="12" cy="12" r="2"></circle>
+                    <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"></path>
+                    <path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"></path>
+                </svg>
+                <span>Efek Doppler</span>
+            </a>
+            <a href="#dawai" class="nav-item" data-section="dawai">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="8" y1="3" x2="8" y2="21"></line>
+                    <line x1="16" y1="3" x2="16" y2="21"></line>
+                    <path d="M3 6h18"></path>
+                    <path d="M3 12h18"></path>
+                    <path d="M3 18h18"></path>
+                </svg>
+                <span>Dawai (String)</span>
+            </a>
+            <a href="#pipa" class="nav-item" data-section="pipa">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <line x1="9" y1="9" x2="9" y2="15"></line>
+                    <line x1="15" y1="9" x2="15" y2="15"></line>
+                </svg>
+                <span>Pipa Organa</span>
+            </a>
+            <a href="#quiz" class="nav-item" data-section="quiz">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4"></path>
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+                <span>Latihan Soal</span>
+            </a>
+            <a href="#about" class="nav-item" data-section="about">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                <span>Tentang</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <span class="version-label">v1.0 SMA Kelas XI</span>
+        </div>
+    </aside>
+    
+    <!-- Mobile Menu Button -->
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Sidebar">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+    </button>
+    
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Top Navigation / Header -->
+        <header class="main-header">
+            <div class="header-left">
+                <h1 id="page-title">Beranda</h1>
+            </div>
+            
+            <div class="header-right">
+                <!-- Learning Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span class="progress-label">Progres Belajar</span>
+                        <span class="progress-percent" id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="progress-bar-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <!-- Dark Mode Switch -->
+                <button class="theme-toggle" id="theme-toggle" title="Ubah Tema">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="m4.93 4.93 1.41 1.41"></path>
+                        <path d="m17.66 17.66 1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="m6.34 17.66-1.41 1.41"></path>
+                        <path d="m19.07 4.93-1.41 1.41"></path>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+            </div>
+        </header>
+        
+        <!-- SPA Sections Container -->
+        <div class="sections-wrapper">
+            
+            <!-- SECTION 1: HOME (BERANDA) -->
+            <section id="home" class="spa-section active">
+                <div class="hero-card">
+                    <div class="hero-content">
+                        <h2>Jelajahi Dunia Gelombang Bunyi! 🔊</h2>
+                        <p>Selamat datang di <strong>AcoustiLab</strong>, laboratorium virtual interaktif untuk mempelajari fisika gelombang bunyi. Di sini kamu akan memahami bagaimana sirene ambulans terdengar berubah nada, bagaimana getaran dawai menghasilkan nada yang indah, dan bagaimana udara bernyanyi di dalam pipa organa.</p>
+                        <button class="btn btn-primary" onclick="navigateToSection('doppler')">Mulai Belajar Sekarang</button>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="wave-animation-container">
+                            <span class="wave-circle"></span>
+                            <span class="wave-circle"></span>
+                            <span class="wave-circle"></span>
+                            <div class="speaker-icon-wrapper">🔊</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid-layout">
+                    <!-- Tujuan Pembelajaran -->
+                    <div class="card glass-card">
+                        <div class="card-header">
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <h3>Tujuan Pembelajaran</h3>
+                        </div>
+                        <ul class="learning-objectives">
+                            <li>
+                                <span class="check-box">✓</span>
+                                <span>Memahami konsep <strong>Efek Doppler</strong> dan menghitung perubahan frekuensi bunyi akibat gerak relatif sumber dan pendengar.</span>
+                            </li>
+                            <li>
+                                <span class="check-box">✓</span>
+                                <span>Menganalisis fenomena gelombang stasioner pada <strong>dawai</strong> dan menentukan frekuensi harmoniknya.</span>
+                            </li>
+                            <li>
+                                <span class="check-box">✓</span>
+                                <span>Menganalisis prinsip kerja <strong>pipa organa terbuka</strong> dan memvisualisasikan perut serta simpul gelombang di dalamnya.</span>
+                            </li>
+                            <li>
+                                <span class="check-box">✓</span>
+                                <span>Mengaplikasikan konsep gelombang bunyi untuk menyelesaikan permasalahan fisika sehari-hari.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Peta Konsep -->
+                    <div class="card glass-card">
+                        <div class="card-header">
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                            <h3>Peta Konsep Interaktif</h3>
+                        </div>
+                        <p class="subtitle">Klik pada salah satu topik untuk langsung melompat ke halaman pembelajaran:</p>
+                        
+                        <div class="concept-map-container">
+                            <svg class="concept-map-svg" viewBox="0 0 400 280">
+                                <!-- Connection Lines -->
+                                <line x1="200" y1="50" x2="200" y2="100" stroke="var(--primary-light)" stroke-width="2" />
+                                <line x1="200" y1="100" x2="70" y2="180" stroke="var(--primary-light)" stroke-width="2" />
+                                <line x1="200" y1="100" x2="200" y2="180" stroke="var(--primary-light)" stroke-width="2" />
+                                <line x1="200" y1="100" x2="330" y2="180" stroke="var(--primary-light)" stroke-width="2" />
+                                
+                                <!-- Root Node -->
+                                <g class="map-node root" transform="translate(200, 40)">
+                                    <rect x="-80" y="-20" width="160" height="40" rx="10" />
+                                    <text dy="5" text-anchor="middle">Gelombang Bunyi</text>
+                                </g>
+                                
+                                <!-- Intermediate Node -->
+                                <g class="map-node intermediate" transform="translate(200, 110)">
+                                    <rect x="-70" y="-15" width="140" height="30" rx="8" />
+                                    <text dy="5" text-anchor="middle">Fenomena & Sumber</text>
+                                </g>
+                                
+                                <!-- Leaves (Links) -->
+                                <g class="map-node leaf" transform="translate(70, 200)" onclick="navigateToSection('doppler')">
+                                    <rect x="-60" y="-20" width="120" height="40" rx="8" />
+                                    <text dy="5" text-anchor="middle">Efek Doppler</text>
+                                </g>
+                                
+                                <g class="map-node leaf" transform="translate(200, 200)" onclick="navigateToSection('dawai')">
+                                    <rect x="-60" y="-20" width="120" height="40" rx="8" />
+                                    <text dy="5" text-anchor="middle">Dawai</text>
+                                </g>
+                                
+                                <g class="map-node leaf" transform="translate(330, 200)" onclick="navigateToSection('pipa')">
+                                    <rect x="-60" y="-20" width="120" height="40" rx="8" />
+                                    <text dy="5" text-anchor="middle">Pipa Organa</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub-materi Navigation Cards -->
+                <h3 class="section-subtitle">Daftar Sub-materi Pembelajaran</h3>
+                <div class="card-grid">
+                    <div class="topic-card pointer" onclick="navigateToSection('doppler')">
+                        <div class="topic-icon doppler-bg">🔊</div>
+                        <h4>Efek Doppler</h4>
+                        <p>Pelajari bagaimana gerakan ambulans mempengaruhi frekuensi bunyi yang kita dengar secara langsung lewat simulasi visual.</p>
+                        <span class="read-more">Pelajari →</span>
+                    </div>
+                    <div class="topic-card pointer" onclick="navigateToSection('dawai')">
+                        <div class="topic-icon dawai-bg">🎸</div>
+                        <h4>Gelombang Dawai</h4>
+                        <p>Eksperimen getaran senar gitar virtual untuk melihat pola nada dasar hingga nada atas di atas layar secara real-time.</p>
+                        <span class="read-more">Pelajari →</span>
+                    </div>
+                    <div class="topic-card pointer" onclick="navigateToSection('pipa')">
+                        <div class="topic-icon pipa-bg">🎺</div>
+                        <h4>Pipa Organa Terbuka</h4>
+                        <p>Amati bagaimana udara menghasilkan resonansi bunyi di dalam pipa organa terbuka dengan bantuan visualisasi partikel longitudinal.</p>
+                        <span class="read-more">Pelajari →</span>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECTION 2: EFEK DOPPLER -->
+            <section id="doppler" class="spa-section">
+                <!-- Main Layout: Sidebar & Content -->
+                <div class="materi-layout">
+                    <!-- Penjelasan Materi (Kiri) -->
+                    <div class="materi-text">
+                        <div class="card glass-card">
+                            <h3>Konsep Efek Doppler</h3>
+                            <p><strong>Efek Doppler</strong> adalah fenomena perubahan frekuensi gelombang bunyi yang didengar oleh pengamat akibat adanya gerak relatif antara sumber bunyi dan pengamat tersebut.</p>
+                            
+                            <h4>Kenapa ini terjadi?</h4>
+                            <p>Ketika sumber bunyi bergerak <strong>mendekati</strong> pendengar, gelombang bunyi di depan sumber akan saling merapat (terkompresi), menyebabkan panjang gelombang mengecil dan frekuensi yang terdeteksi menjadi <strong>lebih tinggi</strong> (nada melengking). Sebaliknya, jika sumber bergerak <strong>menjauhi</strong> pendengar, gelombang akan meregang, menyebabkan frekuensi yang terdeteksi menjadi <strong>lebih rendah</strong> (nada berat).</p>
+                            
+                            <div class="formula-box">
+                                <div class="formula-title">Rumus Efek Doppler</div>
+                                <div class="formula-display">
+                                    <math display="block">
+                                        <msub><mi>f</mi><mi>p</mi></msub>
+                                        <mo>=</mo>
+                                        <mfrac>
+                                            <mrow>
+                                                <mi>v</mi>
+                                                <mo>&plusmn;</mo>
+                                                <msub><mi>v</mi><mi>p</mi></msub>
+                                            </mrow>
+                                            <mrow>
+                                                <mi>v</mi>
+                                                <mo>&mp;</mo>
+                                                <msub><mi>v</mi><mi>s</mi></msub>
+                                            </mrow>
+                                        </mfrac>
+                                        <mo>&middot;</mo>
+                                        <msub><mi>f</mi><mi>s</mi></msub>
+                                    </math>
+                                </div>
+                                <div class="formula-legend">
+                                    <ul>
+                                        <li><strong>f<sub>p</sub></strong> = Frekuensi yang didengar pendengar (Hz)</li>
+                                        <li><strong>f<sub>s</sub></strong> = Frekuensi sumber bunyi asli (Hz)</li>
+                                        <li><strong>v</strong> = Cepat rambat bunyi di udara (m/s)</li>
+                                        <li><strong>v<sub>p</sub></strong> = Kecepatan pendengar (m/s) <br>
+                                            <span class="badge badge-plus">(+) jika mendekati sumber</span>, 
+                                            <span class="badge badge-minus">(-) jika menjauhi sumber</span>
+                                        </li>
+                                        <li><strong>v<sub>s</sub></strong> = Kecepatan sumber bunyi (m/s) <br>
+                                            <span class="badge badge-minus">(-) jika mendekati pendengar</span>, 
+                                            <span class="badge badge-plus">(+) jika menjauhi pendengar</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <h4>Penerapan dalam Kehidupan Sehari-hari</h4>
+                            <ul>
+                                <li><strong>Ambulans / Polisi:</strong> Suara sirene terdengar lebih tinggi saat mendekati kita dan turun saat menjauh.</li>
+                                <li><strong>Radar Cuaca:</strong> Mengukur kecepatan angin dan pergerakan awan badai.</li>
+                                <li><strong>Astronomi:</strong> Menentukan apakah suatu bintang bergerak mendekati Bumi (blue shift) atau menjauh (red shift).</li>
+                            </ul>
+                        </div>
+
+                        <!-- Ringkasan Materi -->
+                        <div class="card glass-card ringkasan-card">
+                            <div class="card-header">
+                                <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path>
+                                    <path d="M6 6h10"></path>
+                                    <path d="M6 10h10"></path>
+                                </svg>
+                                <h3>Ringkasan Konsep Kunci</h3>
+                            </div>
+                            <div class="ringkasan-content">
+                                <ul>
+                                    <li>Mendekati = Frekuensi bertambah tinggi (<span class="math-var">f<sub>p</sub></span> &gt; <span class="math-var">f<sub>s</sub></span>)</li>
+                                    <li>Menjauhi = Frekuensi berkurang (<span class="math-var">f<sub>p</sub></span> &lt; <span class="math-var">f<sub>s</sub></span>)</li>
+                                    <li>Jika diam (<span class="math-var">v<sub>s</sub></span> = 0 atau <span class="math-var">v<sub>p</sub></span> = 0), kecepatannya bernilai 0 di rumus.</li>
+                                    <li>Jika kecepatan angin (<span class="math-var">v<sub>w</sub></span>) diperhitungkan, tambahkan/kurangkan ke cepat rambat bunyi: <span class="math-var">v</span> &plusmn; <span class="math-var">v<sub>w</sub></span>.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Contoh Soal -->
+                        <div class="card glass-card">
+                            <h3>Contoh Soal & Pembahasan</h3>
+                            <div class="problem-box">
+                                <p class="problem-text"><strong>Soal:</strong> Sebuah ambulans bergerak dengan kecepatan 20 m/s sambil membunyikan sirene dengan frekuensi 400 Hz mendekati seorang pengamat yang sedang berdiri diam di pinggir jalan. Jika cepat rambat bunyi di udara adalah 340 m/s, berapakah frekuensi sirene yang didengar oleh pengamat?</p>
+                                <button class="btn btn-secondary btn-sm toggle-solution-btn" onclick="toggleSolution(this)">Tampilkan Pembahasan</button>
+                                <div class="solution-content hidden">
+                                    <h5>Diketahui:</h5>
+                                    <ul>
+                                        <li>$v_s = 20 \text{ m/s}$ (mendekati pendengar $\rightarrow$ bernilai negatif)</li>
+                                        <li>$f_s = 400 \text{ Hz}$</li>
+                                        <li>$v_p = 0 \text{ m/s}$ (pengamat diam)</li>
+                                        <li>$v = 340 \text{ m/s}$</li>
+                                    </ul>
+                                    <h5>Jawab:</h5>
+                                    <p>Menggunakan rumus Efek Doppler:</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>p</sub></span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator"><span class="math-var">v</span> + <span class="math-var">v<sub>p</sub></span></span>
+                                                <span class="denominator"><span class="math-var">v</span> - <span class="math-var">v<sub>s</sub></span></span>
+                                            </span>
+                                            &bull; <span class="math-var">f<sub>s</sub></span>
+                                        </div>
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>p</sub></span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator">340 + 0</span>
+                                                <span class="denominator">340 - 20</span>
+                                            </span>
+                                            &bull; 400
+                                        </div>
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>p</sub></span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator">340</span>
+                                                <span class="denominator">320</span>
+                                            </span>
+                                            &bull; 400
+                                        </div>
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>p</sub></span> = 1,0625 &bull; 400 = 425 Hz
+                                        </div>
+                                    </div>
+                                    <p>Jadi, frekuensi yang didengar oleh pengamat adalah <strong>425 Hz</strong> (frekuensi naik karena ambulans mendekati pengamat).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mark as Read Button -->
+                        <button class="btn btn-success read-complete-btn" data-read-topic="doppler_theory">
+                            <span class="icon">✓</span> Selesai Membaca Materi Ini
+                        </button>
+                    </div>
+
+                    <!-- Simulator Interaktif (Kanan) -->
+                    <div class="materi-simulator">
+                        <div class="card simulator-card">
+                            <div class="simulator-header">
+                                <div class="title-wrap">
+                                    <span class="badge badge-accent">Interactive Lab</span>
+                                    <h3>Virtual Doppler Lab</h3>
+                                </div>
+                                <div class="sim-status" id="doppler-status">Status: Diam</div>
+                            </div>
+                            
+                            <!-- Canvas untuk visualisasi -->
+                            <div class="canvas-container">
+                                <canvas id="doppler-canvas" width="600" height="250"></canvas>
+                            </div>
+                            
+                            <!-- Panel Hasil Real-time -->
+                            <div class="results-panel">
+                                <div class="result-box">
+                                    <span class="result-label">Frekuensi Sumber ($f_s$)</span>
+                                    <span class="result-value" id="doppler-val-fs">400 Hz</span>
+                                </div>
+                                <div class="result-box highlighted">
+                                    <span class="result-label">Frekuensi Didengar ($f_p$)</span>
+                                    <span class="result-value" id="doppler-val-fp">400 Hz</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Status Arah</span>
+                                    <span class="result-value" id="doppler-val-direction">Diam</span>
+                                </div>
+                            </div>
+
+                            <!-- Panel Input & Controls -->
+                            <div class="control-panel">
+                                <div class="control-row-grid">
+                                    <!-- Parameter Input -->
+                                    <div class="control-group">
+                                        <label for="doppler-input-fs">Frekuensi Sumber ($f_s$): <span class="range-val" id="lbl-doppler-fs">400 Hz</span></label>
+                                        <input type="range" id="doppler-input-fs" min="200" max="800" step="10" value="400">
+                                    </div>
+                                    
+                                    <div class="control-group">
+                                        <label for="doppler-input-v">Cepat Rambat Bunyi ($v$): <span class="range-val" id="lbl-doppler-v">340 m/s</span></label>
+                                        <input type="range" id="doppler-input-v" min="300" max="360" step="2" value="340">
+                                    </div>
+
+                                    <div class="control-group">
+                                        <label for="doppler-input-vs">Kecepatan Sumber ($v_s$): <span class="range-val" id="lbl-doppler-vs">40 m/s</span></label>
+                                        <input type="range" id="doppler-input-vs" min="0" max="100" step="5" value="40">
+                                        
+                                        <div class="toggle-group mt-2">
+                                            <span class="toggle-label">Arah Sumber:</span>
+                                            <div class="toggle-buttons">
+                                                <button class="btn-toggle active" id="doppler-dir-vs-approach" onclick="setDopplerDirection('s', 'approach')">Mendekati</button>
+                                                <button class="btn-toggle" id="doppler-dir-vs-recede" onclick="setDopplerDirection('s', 'recede')">Menjauhi</button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="control-group">
+                                        <label for="doppler-input-vp">Kecepatan Pendengar ($v_p$): <span class="range-val" id="lbl-doppler-vp">20 m/s</span></label>
+                                        <input type="range" id="doppler-input-vp" min="0" max="100" step="5" value="20">
+                                        
+                                        <div class="toggle-group mt-2">
+                                            <span class="toggle-label">Arah Pendengar:</span>
+                                            <div class="toggle-buttons">
+                                                <button class="btn-toggle" id="doppler-dir-vp-approach" onclick="setDopplerDirection('p', 'approach')">Mendekati</button>
+                                                <button class="btn-toggle active" id="doppler-dir-vp-recede" onclick="setDopplerDirection('p', 'recede')">Menjauhi</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Action Buttons -->
+                                <div class="action-buttons-container">
+                                    <button class="btn btn-primary" id="btn-doppler-play" onclick="playDopplerSim()">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                                        Play
+                                    </button>
+                                    <button class="btn btn-secondary" id="btn-doppler-pause" onclick="pauseDopplerSim()" disabled>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                                        Pause
+                                    </button>
+                                    <button class="btn btn-danger" id="btn-doppler-reset" onclick="resetDopplerSim()">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><polyline points="3 3 3 8 8 8"></polyline></svg>
+                                        Reset
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mark as Tried Button -->
+                        <button class="btn btn-success sim-complete-btn mt-3" data-tried-topic="doppler_sim">
+                            <span class="icon">✓</span> Saya Sudah Mencoba Simulasi Ini
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECTION 3: DAWAI -->
+            <section id="dawai" class="spa-section">
+                <div class="materi-layout">
+                    <!-- Penjelasan Materi (Kiri) -->
+                    <div class="materi-text">
+                        <div class="card glass-card">
+                            <h3>Gelombang Stasioner pada Dawai</h3>
+                            <p><strong>Dawai</strong> atau senar yang kedua ujungnya terikat akan bergetar dan membentuk **gelombang stasioner** ketika dipetik. Pola getaran yang terbentuk dibatasi oleh kedua ujungnya yang selalu bertindak sebagai **simpul gelombang (node)**.</p>
+                            
+                            <h4>Harmonik Dawai</h4>
+                            <p>Dawai dapat menghasilkan beberapa pola gelombang stasioner yang disebut nada harmonik:</p>
+                            <ul>
+                                <li><strong>Nada Dasar (Harmonik ke-1):</strong> Terbentuk 1 perut dan 2 simpul. Panjang dawai <span class="math-var">L</span> = &frac12;&lambda;.</li>
+                                <li><strong>Nada Atas ke-1 (Harmonik ke-2):</strong> Terbentuk 2 perut dan 3 simpul. Panjang dawai <span class="math-var">L</span> = &lambda;.</li>
+                                <li><strong>Nada Atas ke-2 (Harmonik ke-3):</strong> Terbentuk 3 perut dan 4 simpul. Panjang dawai <span class="math-var">L</span> = 1&frac12;&lambda;.</li>
+                            </ul>
+                            
+                            <div class="formula-box">
+                                <div class="formula-title">Hukum Melde & Frekuensi Harmonik</div>
+                                <div class="formula-display">
+                                    <math display="block">
+                                        <mi>v</mi>
+                                        <mo>=</mo>
+                                        <msqrt>
+                                            <mfrac>
+                                                <mi>F</mi>
+                                                <mi>&mu;</mi>
+                                            </mfrac>
+                                        </msqrt>
+                                        <mo>,</mo>
+                                        <mspace width="1em"></mspace>
+                                        <msub><mi>f</mi><mi>n</mi></msub>
+                                        <mo>=</mo>
+                                        <mfrac>
+                                            <mrow>
+                                                <mi>n</mi>
+                                                <mo>+</mo>
+                                                <mn>1</mn>
+                                            </mrow>
+                                            <mrow>
+                                                <mn>2</mn>
+                                                <mi>L</mi>
+                                            </mrow>
+                                        </mfrac>
+                                        <mo>·</mo>
+                                        <mi>v</mi>
+                                    </math>
+                                </div>
+                                <div class="formula-legend">
+                                    <ul>
+                                        <li><strong>v</strong> = Cepat rambat gelombang pada dawai (m/s)</li>
+                                        <li><strong>F</strong> = Tegangan dawai (Newton)</li>
+                                        <li><strong>&mu; (massa jenis linier)</strong> = Massa per satuan panjang dawai ($m/L$ dalam kg/m)</li>
+                                        <li><strong>f<sub>n</sub></strong> = Frekuensi nada ke-n (Hz). Untuk $n=0$ (nada dasar), $n=1$ (nada atas 1), dst.</li>
+                                        <li><strong>L</strong> = Panjang dawai (m)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ringkasan Materi -->
+                        <div class="card glass-card ringkasan-card">
+                            <div class="card-header">
+                                <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path>
+                                    <path d="M6 6h10"></path>
+                                    <path d="M6 10h10"></path>
+                                </svg>
+                                <h3>Ringkasan Konsep Kunci</h3>
+                            </div>
+                            <div class="ringkasan-content">
+                                <ul>
+                                    <li>Semakin tegang dawai (<span class="math-var">F</span> besar), cepat rambat gelombang (<span class="math-var">v</span>) dan frekuensi (<span class="math-var">f</span>) semakin besar.</li>
+                                    <li>Semakin tebal/berat dawai (<span class="math-var">&mu;</span> besar), cepat rambat gelombang (<span class="math-var">v</span>) dan frekuensi (<span class="math-var">f</span>) semakin kecil.</li>
+                                    <li>Perbandingan frekuensi nada harmonik dawai: <span class="math-var">f<sub>0</sub></span> : <span class="math-var">f<sub>1</sub></span> : <span class="math-var">f<sub>2</sub></span> = 1 : 2 : 3.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Contoh Soal -->
+                        <div class="card glass-card">
+                            <h3>Contoh Soal & Pembahasan</h3>
+                            <div class="problem-box">
+                                <p class="problem-text"><strong>Soal:</strong> Seutas dawai yang panjangnya 2 meter memiliki massa 20 gram. Dawai tersebut ditegangkan dengan gaya sebesar 100 N. Tentukan cepat rambat gelombang pada dawai dan frekuensi nada dasarnya!</p>
+                                <button class="btn btn-secondary btn-sm toggle-solution-btn" onclick="toggleSolution(this)">Tampilkan Pembahasan</button>
+                                <div class="solution-content hidden">
+                                    <h5>Diketahui:</h5>
+                                    <ul>
+                                        <li>$L = 2 \text{ m}$</li>
+                                        <li>$m = 20 \text{ gram} = 0,02 \text{ kg}$</li>
+                                        <li>$F = 100 \text{ N}$</li>
+                                    </ul>
+                                    <h5>Jawab:</h5>
+                                    <p>1. Cari massa per satuan panjang (<span class="math-var">&mu;</span>):</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">&mu;</span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator"><span class="math-var">m</span></span>
+                                                <span class="denominator"><span class="math-var">L</span></span>
+                                            </span>
+                                            =
+                                            <span class="math-fraction">
+                                                <span class="numerator">0,02</span>
+                                                <span class="denominator">2</span>
+                                            </span>
+                                            = 0,01 kg/m
+                                        </div>
+                                    </div>
+                                    <p>2. Cari cepat rambat gelombang (<span class="math-var">v</span>):</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">v</span> = 
+                                            &radic;<span style="border-top: 1.5px solid var(--text-color); padding-top: 1px;">
+                                                <span class="math-fraction" style="font-size:0.85rem;">
+                                                    <span class="numerator"><span class="math-var">F</span></span>
+                                                    <span class="denominator"><span class="math-var">&mu;</span></span>
+                                                </span>
+                                            </span>
+                                            = 
+                                            &radic;<span style="border-top: 1.5px solid var(--text-color); padding-top: 1px;">
+                                                <span class="math-fraction" style="font-size:0.85rem;">
+                                                    <span class="numerator">100</span>
+                                                    <span class="denominator">0,01</span>
+                                                </span>
+                                            </span>
+                                            = &radic;10000 = 100 m/s
+                                        </div>
+                                    </div>
+                                    <p>3. Hitung frekuensi nada dasar (<span class="math-var">f<sub>0</sub></span> untuk <span class="math-var">n</span> = 0):</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>0</sub></span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator"><span class="math-var">v</span></span>
+                                                <span class="denominator">2<span class="math-var">L</span></span>
+                                            </span>
+                                            =
+                                            <span class="math-fraction">
+                                                <span class="numerator">100</span>
+                                                <span class="denominator">2 &bull; 2</span>
+                                            </span>
+                                            = 
+                                            <span class="math-fraction">
+                                                <span class="numerator">100</span>
+                                                <span class="denominator">4</span>
+                                            </span>
+                                            = 25 Hz
+                                        </div>
+                                    </div>
+                                    <p>Jadi, cepat rambat gelombang pada dawai adalah <strong>100 m/s</strong> dan frekuensi nada dasarnya adalah <strong>25 Hz</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mark as Read Button -->
+                        <button class="btn btn-success read-complete-btn" data-read-topic="dawai_theory">
+                            <span class="icon">✓</span> Selesai Membaca Materi Ini
+                        </button>
+                    </div>
+
+                    <!-- Simulator Interaktif (Kanan) -->
+                    <div class="materi-simulator">
+                        <div class="card simulator-card">
+                            <div class="simulator-header">
+                                <div class="title-wrap">
+                                    <span class="badge badge-accent">Interactive Lab</span>
+                                    <h3>Virtual String Lab</h3>
+                                </div>
+                                <div class="harmonic-selector">
+                                    <button class="btn-harmonic active" onclick="setDawaiHarmonic(1)">Harmonik 1</button>
+                                    <button class="btn-harmonic" onclick="setDawaiHarmonic(2)">Harmonik 2</button>
+                                    <button class="btn-harmonic" onclick="setDawaiHarmonic(3)">Harmonik 3</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Canvas Dawai -->
+                            <div class="canvas-container">
+                                <canvas id="dawai-canvas" width="600" height="200"></canvas>
+                            </div>
+                            
+                            <!-- Hasil Perhitungan Real-time -->
+                            <div class="results-panel inline-4">
+                                <div class="result-box">
+                                    <span class="result-label">Cepat Rambat ($v$)</span>
+                                    <span class="result-value" id="dawai-val-v">0 m/s</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Nada Dasar ($f_0$)</span>
+                                    <span class="result-value" id="dawai-val-f0">0 Hz</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Nada Atas 1 ($f_1$)</span>
+                                    <span class="result-value" id="dawai-val-f1">0 Hz</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Nada Atas 2 ($f_2$)</span>
+                                    <span class="result-value" id="dawai-val-f2">0 Hz</span>
+                                </div>
+                            </div>
+
+                            <!-- Panel Input -->
+                            <div class="control-panel">
+                                <div class="control-group">
+                                    <label for="dawai-input-L">Panjang Dawai ($L$): <span class="range-val" id="lbl-dawai-L">1.0 m</span></label>
+                                    <input type="range" id="dawai-input-L" min="0.5" max="3.0" step="0.1" value="1.0">
+                                </div>
+                                
+                                <div class="control-group">
+                                    <label for="dawai-input-F">Tegangan Dawai ($F$): <span class="range-val" id="lbl-dawai-F">100 N</span></label>
+                                    <input type="range" id="dawai-input-F" min="10" max="400" step="10" value="100">
+                                </div>
+                                
+                                <div class="control-group">
+                                    <label for="dawai-input-mu">Massa Jenis Linier ($\mu$): <span class="range-val" id="lbl-dawai-mu">0.005 kg/m</span></label>
+                                    <input type="range" id="dawai-input-mu" min="0.001" max="0.02" step="0.001" value="0.005">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mark as Tried Button -->
+                        <button class="btn btn-success sim-complete-btn mt-3" data-tried-topic="dawai_sim">
+                            <span class="icon">✓</span> Saya Sudah Mencoba Simulasi Ini
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECTION 4: PIPA ORGANA TERBUKA -->
+            <section id="pipa" class="spa-section">
+                <div class="materi-layout">
+                    <!-- Penjelasan Materi (Kiri) -->
+                    <div class="materi-text">
+                        <div class="card glass-card">
+                            <h3>Pipa Organa Terbuka</h3>
+                            <p><strong>Pipa organa terbuka</strong> adalah sebuah kolom udara berbentuk tabung yang kedua ujungnya terbuka. Karena kedua ujung tabung bebas berinteraksi dengan udara luar, molekul udara di ujung-ujung pipa memiliki kebebasan maksimum untuk bergetar, sehingga kedua ujung tabung bertindak sebagai **perut simpangan (antinode)**.</p>
+                            
+                            <h4>Harmonik Pipa Organa Terbuka</h4>
+                            <ul>
+                                <li><strong>Nada Dasar (Harmonik ke-1):</strong> Terbentuk 2 perut dan 1 simpul. Panjang pipa <span class="math-var">L</span> = &frac12;&lambda;.</li>
+                                <li><strong>Nada Atas ke-1 (Harmonik ke-2):</strong> Terbentuk 3 perut dan 2 simpul. Panjang pipa <span class="math-var">L</span> = &lambda;.</li>
+                                <li><strong>Nada Atas ke-2 (Harmonik ke-3):</strong> Terbentuk 4 perut dan 3 simpul. Panjang pipa <span class="math-var">L</span> = 1&frac12;&lambda;.</li>
+                            </ul>
+                            
+                            <div class="formula-box">
+                                <div class="formula-title">Rumus Frekuensi Pipa Organa Terbuka</div>
+                                <div class="formula-display">
+                                    <math display="block">
+                                        <msub><mi>f</mi><mi>n</mi></msub>
+                                        <mo>=</mo>
+                                        <mfrac>
+                                            <mrow>
+                                                <mi>n</mi>
+                                                <mo>+</mo>
+                                                <mn>1</mn>
+                                            </mrow>
+                                            <mrow>
+                                                <mn>2</mn>
+                                                <mi>L</mi>
+                                            </mrow>
+                                        </mfrac>
+                                        <mo>·</mo>
+                                        <mi>v</mi>
+                                    </math>
+                                </div>
+                                <div class="formula-legend">
+                                    <ul>
+                                        <li><strong>f<sub>n</sub></strong> = Frekuensi harmonik ke-(n+1) (Hz)</li>
+                                        <li><strong>n</strong> = Tingkat harmonik ($n = 0$ untuk nada dasar, $n = 1$ untuk nada atas ke-1, dst.)</li>
+                                        <li><strong>L</strong> = Panjang pipa organa (m)</li>
+                                        <li><strong>v</strong> = Cepat rambat bunyi di udara (m/s)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ringkasan Materi -->
+                        <div class="card glass-card ringkasan-card">
+                            <div class="card-header">
+                                <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path>
+                                    <path d="M6 6h10"></path>
+                                    <path d="M6 10h10"></path>
+                                </svg>
+                                <h3>Ringkasan Konsep Kunci</h3>
+                            </div>
+                            <div class="ringkasan-content">
+                                <ul>
+                                    <li>Pola perut/simpul simpangan di ujung-ujung pipa organa terbuka selalu berupa perut (P).</li>
+                                    <li>Perbandingan frekuensi nada harmonik pipa organa terbuka sama persis dengan dawai: <span class="math-var">f<sub>0</sub></span> : <span class="math-var">f<sub>1</sub></span> : <span class="math-var">f<sub>2</sub></span> = 1 : 2 : 3.</li>
+                                    <li>Panjang kolom udara menentukan tinggi rendahnya nada. Semakin panjang pipa (<span class="math-var">L</span> besar), frekuensi (<span class="math-var">f</span>) nada akan semakin rendah.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Contoh Soal -->
+                        <div class="card glass-card">
+                            <h3>Contoh Soal & Pembahasan</h3>
+                            <div class="problem-box">
+                                <p class="problem-text"><strong>Soal:</strong> Sebuah pipa organa terbuka memiliki panjang 50 cm. Jika cepat rambat bunyi di udara saat itu adalah 340 m/s, hitunglah frekuensi nada dasar dan nada atas kedua pipa tersebut!</p>
+                                <button class="btn btn-secondary btn-sm toggle-solution-btn" onclick="toggleSolution(this)">Tampilkan Pembahasan</button>
+                                <div class="solution-content hidden">
+                                    <h5>Diketahui:</h5>
+                                    <ul>
+                                        <li>$L = 50 \text{ cm} = 0,5 \text{ m}$</li>
+                                        <li>$v = 340 \text{ m/s}$</li>
+                                    </ul>
+                                    <h5>Jawab:</h5>
+                                    <p>1. Nada dasar (<span class="math-var">n</span> = 0):</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>0</sub></span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator"><span class="math-var">v</span></span>
+                                                <span class="denominator">2<span class="math-var">L</span></span>
+                                            </span>
+                                            =
+                                            <span class="math-fraction">
+                                                <span class="numerator">340</span>
+                                                <span class="denominator">2 &bull; 0,5</span>
+                                            </span>
+                                            =
+                                            <span class="math-fraction">
+                                                <span class="numerator">340</span>
+                                                <span class="denominator">1</span>
+                                            </span>
+                                            = 340 Hz
+                                        </div>
+                                    </div>
+                                    <p>2. Nada atas kedua (<span class="math-var">n</span> = 2 / Harmonik ke-3):</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>2</sub></span> = 
+                                            <span class="math-fraction">
+                                                <span class="numerator">2 + 1</span>
+                                                <span class="denominator">2<span class="math-var">L</span></span>
+                                            </span>
+                                            &bull; <span class="math-var">v</span>
+                                            =
+                                            <span class="math-fraction">
+                                                <span class="numerator">3</span>
+                                                <span class="denominator">2 &bull; 0,5</span>
+                                            </span>
+                                            &bull; 340
+                                            = 3 &bull; 340 = 1020 Hz
+                                        </div>
+                                    </div>
+                                    <p>Atau menggunakan perbandingan:</p>
+                                    <div class="calc-step">
+                                        <div class="math-expr">
+                                            <span class="math-var">f<sub>2</sub></span> = 3 &bull; <span class="math-var">f<sub>0</sub></span> = 3 &bull; 340 = 1020 Hz
+                                        </div>
+                                    </div>
+                                    <p>Jadi, frekuensi nada dasarnya adalah <strong>340 Hz</strong> dan nada atas keduanya adalah <strong>1020 Hz</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mark as Read Button -->
+                        <button class="btn btn-success read-complete-btn" data-read-topic="pipa_theory">
+                            <span class="icon">✓</span> Selesai Membaca Materi Ini
+                        </button>
+                    </div>
+
+                    <!-- Simulator Interaktif (Kanan) -->
+                    <div class="materi-simulator">
+                        <div class="card simulator-card">
+                            <div class="simulator-header">
+                                <div class="title-wrap">
+                                    <span class="badge badge-accent">Interactive Lab</span>
+                                    <h3>Virtual Organ Pipe Lab</h3>
+                                </div>
+                                <div class="harmonic-selector">
+                                    <button class="btn-harmonic active" onclick="setPipeHarmonic(1)">Harmonik 1</button>
+                                    <button class="btn-harmonic" onclick="setPipeHarmonic(2)">Harmonik 2</button>
+                                    <button class="btn-harmonic" onclick="setPipeHarmonic(3)">Harmonik 3</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Canvas Pipa Organa -->
+                            <div class="canvas-container">
+                                <canvas id="pipa-canvas" width="600" height="200"></canvas>
+                            </div>
+                            
+                            <!-- Hasil Perhitungan -->
+                            <div class="results-panel inline-4">
+                                <div class="result-box">
+                                    <span class="result-label">Nada Dasar ($f_0$)</span>
+                                    <span class="result-value" id="pipa-val-f0">0 Hz</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Nada Atas 1 ($f_1$)</span>
+                                    <span class="result-value" id="pipa-val-f1">0 Hz</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Nada Atas 2 ($f_2$)</span>
+                                    <span class="result-value" id="pipa-val-f2">0 Hz</span>
+                                </div>
+                                <div class="result-box">
+                                    <span class="result-label">Nada Atas 3 ($f_3$)</span>
+                                    <span class="result-value" id="pipa-val-f3">0 Hz</span>
+                                </div>
+                            </div>
+
+                            <!-- Panel Input -->
+                            <div class="control-panel">
+                                <div class="control-group">
+                                    <label for="pipa-input-L">Panjang Pipa ($L$): <span class="range-val" id="lbl-pipa-L">1.0 m</span></label>
+                                    <input type="range" id="pipa-input-L" min="0.2" max="2.0" step="0.1" value="1.0">
+                                </div>
+                                
+                                <div class="control-group">
+                                    <label for="pipa-input-v">Cepat Rambat Bunyi ($v$): <span class="range-val" id="lbl-pipa-v">340 m/s</span></label>
+                                    <input type="range" id="pipa-input-v" min="300" max="360" step="2" value="340">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mark as Tried Button -->
+                        <button class="btn btn-success sim-complete-btn mt-3" data-tried-topic="pipa_sim">
+                            <span class="icon">✓</span> Saya Sudah Mencoba Simulasi Ini
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECTION 5: LATIHAN SOAL -->
+            <section id="quiz" class="spa-section">
+                <div class="quiz-layout-wrapper">
+                    <!-- Home Screen Quiz -->
+                    <div class="card glass-card quiz-start-card" id="quiz-start-screen">
+                        <div class="quiz-start-icon">📝</div>
+                        <h2>Uji Pemahamanmu!</h2>
+                        <p>Mari uji seberapa dalam pemahamanmu mengenai Gelombang Bunyi (Efek Doppler, Dawai, & Pipa Organa Terbuka). Kuis ini terdiri dari <strong>10 soal pilihan ganda</strong> dengan pembahasan langsung.</p>
+                        
+                        <div class="quiz-features">
+                            <div class="q-feature-item">
+                                <span class="q-icon">🎯</span>
+                                <span>10 Soal Pilihan Ganda</span>
+                            </div>
+                            <div class="q-feature-item">
+                                <span class="q-icon">⚡</span>
+                                <span>Pembahasan Instan</span>
+                            </div>
+                            <div class="q-feature-item">
+                                <span class="q-icon">🏆</span>
+                                <span>Skor Otomatis di Akhir</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-lg" onclick="startQuiz()">Mulai Kuis Sekarang</button>
+                    </div>
+                    
+                    <!-- Play Screen Quiz -->
+                    <div class="quiz-play-container hidden" id="quiz-play-screen">
+                        <!-- Progress & Score Header -->
+                        <div class="quiz-header-bar">
+                            <div class="quiz-progress-text">Soal <span id="current-question-num">1</span> dari <span id="total-questions-num">10</span></div>
+                            <div class="quiz-timer" id="quiz-score-badge">Skor: 0</div>
+                        </div>
+                        
+                        <!-- Question Card -->
+                        <div class="card quiz-question-card">
+                            <p class="question-text" id="question-text">Memuat pertanyaan...</p>
+                            
+                            <div class="options-container" id="options-container">
+                                <!-- Options will be injected here -->
+                            </div>
+                        </div>
+                        
+                        <!-- Feedback Box -->
+                        <div class="card feedback-card hidden" id="quiz-feedback-box">
+                            <div class="feedback-header">
+                                <span class="feedback-status-icon" id="feedback-icon">✓</span>
+                                <h4 id="feedback-title">Jawaban Benar!</h4>
+                            </div>
+                            <p class="feedback-explanation" id="feedback-explanation">Pembahasan akan muncul di sini.</p>
+                            <button class="btn btn-primary" id="btn-next-question" onclick="nextQuestion()">Soal Berikutnya →</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Result Screen Quiz -->
+                    <div class="card glass-card quiz-result-card hidden" id="quiz-result-screen">
+                        <div class="result-score-circle">
+                            <span class="score-label">Skor Akhir</span>
+                            <span class="score-val" id="quiz-final-score">0</span>
+                        </div>
+                        <h2 id="result-message">Selamat! Kamu Menyelesaikan Kuis.</h2>
+                        <p id="result-desc">Kamu menjawab dengan benar 0 dari 10 soal.</p>
+                        
+                        <div class="action-buttons-container justify-center">
+                            <button class="btn btn-primary" onclick="restartQuiz()">Coba Lagi</button>
+                            <button class="btn btn-secondary" onclick="navigateToSection('home')">Kembali ke Beranda</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECTION 6: TENTANG -->
+            <section id="about" class="spa-section">
+                <div class="about-grid">
+                    <!-- Left: About App -->
+                    <div class="card glass-card">
+                        <h3>Tentang AcoustiLab</h3>
+                        <p><strong>AcoustiLab</strong> adalah media pembelajaran interaktif berbasis web yang didesain khusus untuk membantu siswa SMA Kelas XI memahami materi fisika <strong>Gelombang Bunyi</strong> dengan cara yang visual, eksperimental, dan menyenangkan.</p>
+                        
+                        <p>Pembelajaran fisika sering dianggap abstrak, terutama ketika membahas pergeseran frekuensi pada Efek Doppler, atau mengimajinasikan perut dan simpul gelombang stasioner di dalam kolom udara dan senar. Dengan simulasi berbasis Canvas HTML5, AcoustiLab menghadirkan visualisasi real-time sehingga fenomena tersebut dapat langsung diamati dan dimanipulasi parameter-parameternya.</p>
+                        
+                        <h4>Fitur Utama AcoustiLab:</h4>
+                        <ul>
+                            <li><strong>Simulasi Real-time:</strong> Kontrol dinamis parameter frekuensi, panjang, gaya tegangan, kecepatan, dan medium.</li>
+                            <li><strong>Pembahasan Konseptual & Soal:</strong> Memadukan visualisasi praktis dengan landasan teori rumus fisika lengkap.</li>
+                            <li><strong>Sistem Progres Belajar:</strong> Menyimpan kemajuan belajar siswa untuk memastikan seluruh materi telah dikuasai.</li>
+                            <li><strong>Dark & Light Mode:</strong> Tampilan yang nyaman untuk belajar kapan pun, baik siang maupun malam.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Right: Developer & Tech Info -->
+                    <div class="card glass-card text-center">
+                        <div class="profile-avatar">🎓</div>
+                        <h3>Informasi Akademik</h3>
+                        <p class="subtitle">Media Pembelajaran Fisika SMA Kelas XI</p>
+                        
+                        <hr class="card-divider">
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Mata Pelajaran</span>
+                                <span class="info-value">Fisika</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Materi Pokok</span>
+                                <span class="info-value">Gelombang Bunyi</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Target Audiens</span>
+                                <span class="info-value">Kelas XI SMA/MA</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Teknologi</span>
+                                <span class="info-value">HTML5, CSS3, ES6 JavaScript</span>
+                            </div>
+                        </div>
+
+                        <hr class="card-divider">
+                        
+                        <p class="disclaimer">Dibuat menggunakan teknologi Canvas HTML5 modern untuk render animasi partikel udara dan gelombang berkecepatan tinggi tanpa lag.</p>
+                    </div>
+                </div>
+            </section>
+            
+        </div>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="simulations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
